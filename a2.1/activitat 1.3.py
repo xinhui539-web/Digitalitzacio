@@ -1,3 +1,4 @@
+
 llista=['Maria','Jose','Pepe','Ana']
 
 llista.append('Pau')
