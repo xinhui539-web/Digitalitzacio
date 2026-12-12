@@ -1,9 +1,9 @@
 textdna = "atggatcattta"
 contador = 0
 
-for letra in textdna:
-    if letra == "a":
+for i in range(len(textdna)):
+    if textdna[i] == "a":
         contador += 1
-        print("Posición:", contador)
+        print("Posición:", i)
 
-print("Total:", textdna.count("a"))
+print("Total:", contador)
